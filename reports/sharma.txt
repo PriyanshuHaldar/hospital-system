@@ -1,0 +1,4 @@
+P003, Ichigo Kurosaki, Dr. Sharma
+P004, Yoshiki, Dr. Sharma
+P006, Roronoa Zoro, Dr. Sharma
+P007, Sasuke Uchiha, Dr. Sharma

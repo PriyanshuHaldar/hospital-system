@@ -1,0 +1,10 @@
+P001, Monkey D. Luffy, Dr. Sakura Haruno
+P002, Naruto Uzumaki, Dr. Tony Tony Chopper
+P003, Ichigo Kurosaki, Dr. Sharma
+P004, Yoshiki, Dr. Sharma
+P005, Yuji Itadori, Dr. Rukia Kuchiki
+P006, Roronoa Zoro, Dr. Sharma
+P007, Sasuke Uchiha, Dr. Sharma
+P008, Rukia Kuchiki, Dr. Megumi Fushiguro
+P009, Hikaru, Dr. Nami
+P010, Satoru Gojo, Dr. Kakashi Hatake
